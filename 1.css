@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family:  "Comfortaa", sans-serif;
+    background-color: #f6f0fc;
+}
+
+
+header, footer {
+    background-color: #ffffff;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+}
+
+nav {
+    background-color: #BFB3EA;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    opacity: 5;
+}
+
+nav a {
+    text-decoration: none;
+    color: #C2BBF0;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 0 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+nav a:hover {
+    background-color: #B9A6E0;
+}
+
+nav ul li {
+    display: inline-block;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #F1E3F3;
+}
+
+nav ul li a:hover {
+    color: #EFEBF7;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+}
+
+#loginForm {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    width: 322px;
+    text-align: center;
+}
+
+#loginForm h2 {
+    margin-bottom: 15px;
+    color: #9F84BD;
+}
+
+#loginForm label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+    color: #333;
+    text-align: left;
+}
+
+#loginForm input[type="text"],
+#loginForm input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 0 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+#loginForm input[type="submit"] {
+    margin-top: 20px;
+    background-color: #9F84BD;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    width: 100%;
+}
+
+#loginForm input[type="submit"]:hover {
+    background-color: #7f68a0;
+}
+
+footer {
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
